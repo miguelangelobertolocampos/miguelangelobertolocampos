@@ -16,7 +16,7 @@ Estudante de tecnologia residente no ABC Paulista, São Paulo, com foco em Infor
 | [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | Códigos de estudos de Python organizados por tema |
 | [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Sistema de cadastro de alunos com autenticação, desenvolvido em Streamlit |
 | [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | Sistema de cadastro de clientes desenvolvido em Streamlit |
-| [site1](https://github.com/miguelangelobertolocampos/site1) | Página de jogos clássicos desenvolvida em HTML, CSS e JavaScript |
+| [gamerhub-jogos-classicos](https://github.com/miguelangelobertolocampos/gamerhub-jogos-classicos) | Página de jogos clássicos desenvolvida em HTML, CSS e JavaScript |
 
 ---
 
@@ -38,4 +38,4 @@ Technology student based in ABC Paulista, São Paulo, Brazil, focused on Busines
 | [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | Python study code organized by topic |
 | [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Student registration system with authentication, built with Streamlit |
 | [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | Client registration system built with Streamlit |
-| [site1](https://github.com/miguelangelobertolocampos/site1) | Classic games page built with HTML, CSS and JavaScript |
+| [gamerhub-jogos-classicos](https://github.com/miguelangelobertolocampos/gamerhub-jogos-classicos) | Classic games page built with HTML, CSS and JavaScript |
