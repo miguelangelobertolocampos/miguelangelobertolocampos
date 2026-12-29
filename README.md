@@ -7,9 +7,8 @@ Estudante de tecnologia residente no ABC Paulista, São Paulo, com foco em **Inf
 ## Perfil
 
 - **Áreas de interesse:** sistemas de informação, análise de dados e processos de negócio
-- **Tecnologias:** Python, Streamlit, HTML, CSS, Git e GitHub
+- **Tecnologias:** Python e Microsoft Office
 - **Idiomas:** português (nativo) e inglês avançado
-- **Em desenvolvimento:** Excel, SQL e Power BI
 
 ## Projetos
 
@@ -31,9 +30,8 @@ Technology student based in ABC Paulista, São Paulo, Brazil, focused on **Busin
 ## Profile
 
 - **Areas of interest:** information systems, data analysis and business processes
-- **Technologies:** Python, Streamlit, HTML, CSS, Git and GitHub
+- **Technologies:** Python and Microsoft Office
 - **Languages:** Portuguese (native) and advanced English
-- **Currently developing:** Excel, SQL and Power BI
 
 ## Projects
 
