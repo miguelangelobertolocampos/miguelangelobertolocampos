@@ -1,41 +1,41 @@
-# Olá, eu sou o Miguel 👋
+# Miguel Angelo Bertolo Campos
 
-> 🇧🇷 Português · 🇺🇸 [English below](#hi-im-miguel-)
+[Português](#miguel-angelo-bertolo-campos) · [English](#miguel-angelo-bertolo-campos-1)
 
-Estudante de tecnologia do ABC Paulista (SP), focado em **Informática para Negócios** — a interseção entre TI e gestão. Estudo programação desde 2025 e busco minha primeira oportunidade de estágio em tecnologia/dados.
+Estudante de tecnologia residente no ABC Paulista, São Paulo, com foco em Informática para Negócios, área que integra tecnologia da informação e gestão empresarial. Estudo programação desde 2025 e busco minha primeira oportunidade de estágio nas áreas de tecnologia e dados.
 
-- 🎓 Foco: sistemas de informação, dados e processos de negócio
-- 💻 Python, Streamlit, HTML/CSS, Git e GitHub
-- 🌎 Inglês avançado (estudo desde os 5 anos)
-- 📊 Em evolução: Excel, SQL, Power BI
+- **Áreas de interesse:** sistemas de informação, análise de dados e processos de negócio
+- **Tecnologias:** Python, Streamlit, HTML, CSS, Git e GitHub
+- **Idiomas:** português (nativo) e inglês avançado
+- **Em desenvolvimento:** Excel, SQL e Power BI
 
-## 🚀 Projetos em destaque
+## Projetos
 
 | Projeto | Descrição |
 |---|---|
-| [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | Códigos dos meus estudos de Python organizados por tema: fundamentos, condicionais, laços, listas/dicionários, JSON e pequenos sistemas |
-| [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Aplicação web com Streamlit: tela de login e estrutura modular (components/controllers) |
-| [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | CRUD de clientes em Streamlit com abas de cadastro, listagem, edição e exclusão |
-| [site1](https://github.com/miguelangelobertolocampos/site1) | Página web em HTML/CSS |
+| [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | Códigos de estudos de Python organizados por tema |
+| [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Sistema de cadastro de alunos com autenticação, desenvolvido em Streamlit |
+| [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | Sistema de cadastro de clientes desenvolvido em Streamlit |
+| [site1](https://github.com/miguelangelobertolocampos/site1) | Página de jogos clássicos desenvolvida em HTML, CSS e JavaScript |
 
 ---
 
-# Hi, I'm Miguel 👋
+# Miguel Angelo Bertolo Campos
 
-> 🇺🇸 English · 🇧🇷 [Português acima](#olá-eu-sou-o-miguel-)
+[Português](#miguel-angelo-bertolo-campos) · [English](#miguel-angelo-bertolo-campos-1)
 
-Technology student from ABC Paulista, São Paulo, Brazil, focused on **Business Informatics** — the intersection of IT and management. I've been studying programming since 2025 and I'm looking for my first internship opportunity in technology/data.
+Technology student based in ABC Paulista, São Paulo, Brazil, focused on Business Informatics, a field that integrates information technology and business management. I have been studying programming since 2025 and I am seeking my first internship opportunity in technology and data.
 
-- 🎓 Focus: information systems, data and business processes
-- 💻 Python, Streamlit, HTML/CSS, Git and GitHub
-- 🌎 Advanced English (studying since age 5)
-- 📊 Currently leveling up: Excel, SQL, Power BI
+- **Areas of interest:** information systems, data analysis and business processes
+- **Technologies:** Python, Streamlit, HTML, CSS, Git and GitHub
+- **Languages:** Portuguese (native) and advanced English
+- **Currently developing:** Excel, SQL and Power BI
 
-## 🚀 Featured projects
+## Projects
 
 | Project | Description |
 |---|---|
-| [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | My Python study code organized by topic: fundamentals, conditionals, loops, lists/dicts, JSON and small systems |
-| [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Streamlit web app: login screen with a modular structure (components/controllers) |
-| [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | Client CRUD built with Streamlit: create, list, edit and delete tabs |
-| [site1](https://github.com/miguelangelobertolocampos/site1) | HTML/CSS web page |
+| [estudos-python](https://github.com/miguelangelobertolocampos/estudos-python) | Python study code organized by topic |
+| [projeto_login_streamlit](https://github.com/miguelangelobertolocampos/projeto_login_streamlit) | Student registration system with authentication, built with Streamlit |
+| [projeto_streamlit](https://github.com/miguelangelobertolocampos/projeto_streamlit) | Client registration system built with Streamlit |
+| [site1](https://github.com/miguelangelobertolocampos/site1) | Classic games page built with HTML, CSS and JavaScript |
